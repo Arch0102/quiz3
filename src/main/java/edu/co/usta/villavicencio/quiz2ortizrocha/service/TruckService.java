@@ -1,13 +1,13 @@
 package edu.co.usta.villavicencio.quiz2ortizrocha.service;
 
-import com.example.quiz2.dto.truck.TruckRequest;
-import com.example.quiz2.dto.truck.TruckResponse;
-import com.example.quiz2.entity.AppUser;
-import com.example.quiz2.entity.Role;
-import com.example.quiz2.entity.Truck;
-import com.example.quiz2.exception.ResourceNotFoundException;
-import com.example.quiz2.repository.AppUserRepository;
-import com.example.quiz2.repository.TruckRepository;
+import edu.co.usta.villavicencio.quiz2ortizrocha.dto.truck.TruckRequest;
+import edu.co.usta.villavicencio.quiz2ortizrocha.dto.truck.TruckResponse;
+import edu.co.usta.villavicencio.quiz2ortizrocha.entity.AppUser;
+import edu.co.usta.villavicencio.quiz2ortizrocha.entity.Role;
+import edu.co.usta.villavicencio.quiz2ortizrocha.entity.Truck;
+import edu.co.usta.villavicencio.quiz2ortizrocha.exception.ResourceNotFoundException;
+import edu.co.usta.villavicencio.quiz2ortizrocha.repository.AppUserRepository;
+import edu.co.usta.villavicencio.quiz2ortizrocha.repository.TruckRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
